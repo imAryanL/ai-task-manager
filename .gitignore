@@ -1,0 +1,17 @@
+# Files I keep out of GitHub. The Expo app has its own .gitignore too, this is the safety net.
+
+# installed packages, npm install brings them back
+node_modules/
+
+# my real Supabase settings, only .env.example goes to GitHub
+.env*.local
+
+# Expo's local cache and build files
+.expo/
+dist/
+
+# Claude Code settings, not part of the project
+.claude/
+
+# Mac junk
+.DS_Store

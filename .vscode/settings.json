@@ -1,0 +1,9 @@
+// Editor settings for VS Code.
+// This turns on the Deno extension only for the Supabase functions folder,
+// so the red squiggles on the npm: imports and Deno go away.
+{
+  // keep Deno off for the whole project
+  "deno.enable": false,
+  // turn Deno on only for the edge functions, the Expo app later stays normal TypeScript
+  "deno.enablePaths": ["supabase/functions"]
+}
